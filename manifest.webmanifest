@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Chavinho Groove versão 0.1 by Rodrigo Fresno",
+  "short_name": "Chavinho Groove",
+  "description": "Chavinho Groove — reconstrução independente por Rodrigo Fresno.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#211b17",
+  "theme_color": "#29231f",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

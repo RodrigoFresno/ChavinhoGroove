@@ -1,0 +1,54 @@
+{
+  "total_mp3": 236,
+  "counts_by_category": {
+    "Músicas e Outros": 28,
+    "Seu Madruga": 38,
+    "Chapolin": 22,
+    "Quico": 28,
+    "Chiquinha": 15,
+    "Godinez": 6,
+    "Senhor Barriga": 11,
+    "Chaves": 53,
+    "Sr. Furtado": 2,
+    "Professor Girafales": 10,
+    "Dona Florinda": 13,
+    "Pópis": 1,
+    "Jaiminho": 4,
+    "Nhonho": 2,
+    "Bruxa do 71": 3
+  },
+  "unmatched_manual_ids": [],
+  "duplicate_assignments": [],
+  "fallback_assignments": [
+    [
+      "calma",
+      "Chaves",
+      "Calma"
+    ],
+    [
+      "madruga_mama",
+      "Seu Madruga",
+      "Madruga mama"
+    ],
+    [
+      "madruga_nao",
+      "Seu Madruga",
+      "Madruga nao"
+    ],
+    [
+      "me_nego_a_dever",
+      "Chaves",
+      "Me nego a dever"
+    ],
+    [
+      "nem_parece",
+      "Chaves",
+      "Nem parece"
+    ],
+    [
+      "ta_chorando",
+      "Chaves",
+      "Ta chorando"
+    ]
+  ]
+}

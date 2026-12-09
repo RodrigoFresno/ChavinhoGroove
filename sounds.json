@@ -1,0 +1,1418 @@
+[
+  {
+    "id": "a_brincar",
+    "title": "A brincar",
+    "file": "falas/m_sicas_e_outros/a_brincar.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "acapulto_tema",
+    "title": "Acapulto tema",
+    "file": "falas/m_sicas_e_outros/acapulto_tema.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "advogado",
+    "title": "Advogado",
+    "file": "falas/seu_madruga/advogado.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "aerolito",
+    "title": "Aerolito",
+    "file": "falas/chapolin/aerolito.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "ambulancia",
+    "title": "Ambulancia",
+    "file": "falas/quico/ambulancia.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "amola",
+    "title": "Amola",
+    "file": "falas/chiquinha/amola.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "ancia",
+    "title": "Ancia",
+    "file": "falas/quico/ancia.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "animais",
+    "title": "Animais",
+    "file": "falas/chiquinha/animais.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "antiguidade",
+    "title": "Antiguidade",
+    "file": "falas/chiquinha/antiguidade.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "assovio",
+    "title": "Assovio",
+    "file": "falas/godinez/assovio.mp3",
+    "category": "Godinez"
+  },
+  {
+    "id": "assovio2",
+    "title": "Assovio2",
+    "file": "falas/godinez/assovio2.mp3",
+    "category": "Godinez"
+  },
+  {
+    "id": "astucia",
+    "title": "Astucia",
+    "file": "falas/chapolin/astucia.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "atores_vemos",
+    "title": "Atores vemos",
+    "file": "falas/seu_madruga/atores_vemos.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "barriga_nome",
+    "title": "Barriga nome",
+    "file": "falas/senhor_barriga/barriga_nome.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "bater_com_a_mao",
+    "title": "Bater com a mao",
+    "file": "falas/quico/bater_com_a_mao.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "batida_rancheira",
+    "title": "Batida rancheira",
+    "file": "falas/chaves/batida_rancheira.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "batman",
+    "title": "Batman",
+    "file": "falas/chapolin/batman.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "batman_superhomem",
+    "title": "Batman superhomem",
+    "file": "falas/chapolin/batman_superhomem.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "bgmpianoa",
+    "title": "BGM pianoa",
+    "file": "falas/m_sicas_e_outros/bgmpianoa.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "bgmpianob",
+    "title": "BGM pianob",
+    "file": "falas/m_sicas_e_outros/bgmpianob.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "bgmpianoc",
+    "title": "BGM pianoc",
+    "file": "falas/m_sicas_e_outros/bgmpianoc.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "bgmpianod",
+    "title": "BGM pianod",
+    "file": "falas/m_sicas_e_outros/bgmpianod.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "bgmpianoe",
+    "title": "BGM pianoe",
+    "file": "falas/m_sicas_e_outros/bgmpianoe.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "bgmpianof",
+    "title": "BGM pianof",
+    "file": "falas/m_sicas_e_outros/bgmpianof.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "bgmpianog",
+    "title": "BGM pianog",
+    "file": "falas/m_sicas_e_outros/bgmpianog.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "boa_sorte",
+    "title": "Boa sorte",
+    "file": "falas/sr_furtado/boa_sorte.mp3",
+    "category": "Sr. Furtado"
+  },
+  {
+    "id": "bola_me_bateu",
+    "title": "Bola me bateu",
+    "file": "falas/quico/bola_me_bateu.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "bolinhos",
+    "title": "Bolinhos",
+    "file": "falas/chaves/bolinhos.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "bom_pra_tosse",
+    "title": "Bom pra tosse",
+    "file": "falas/seu_madruga/bom_pra_tosse.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "bonita_sua_roupa",
+    "title": "Bonita sua roupa",
+    "file": "falas/m_sicas_e_outros/bonita_sua_roupa.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "boys",
+    "title": "Boys",
+    "file": "falas/m_sicas_e_outros/boys.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "brigado",
+    "title": "Brigado",
+    "file": "falas/chaves/brigado.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "brincando_de_verdade",
+    "title": "Brincando de verdade",
+    "file": "falas/chiquinha/brincando_de_verdade.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "bruxa",
+    "title": "Bruxa",
+    "file": "falas/quico/bruxa.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "by_the_river",
+    "title": "By the river",
+    "file": "falas/m_sicas_e_outros/by_the_river.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "cachorro_quente",
+    "title": "Cachorro quente",
+    "file": "falas/chaves/cachorro_quente.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "cacuquei",
+    "title": "Cacuquei",
+    "file": "falas/chaves/cacuquei.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "cale_se",
+    "title": "Cale se",
+    "file": "falas/quico/cale_se.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "calma",
+    "title": "Calma",
+    "file": "falas/chaves/calma.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "camponesas",
+    "title": "Camponesas",
+    "file": "falas/chapolin/camponesas.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "cao_arrependido",
+    "title": "Cao arrependido",
+    "file": "falas/chaves/cao_arrependido.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "carta",
+    "title": "Carta",
+    "file": "falas/chaves/carta.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "caveira",
+    "title": "Caveira",
+    "file": "falas/seu_madruga/caveira.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "chapeus",
+    "title": "Chapeus",
+    "file": "falas/seu_madruga/chapeus.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "chapolin_ingles",
+    "title": "Chapolin ingles",
+    "file": "falas/chapolin/chapolin_ingles.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "chapolinbgm",
+    "title": "ChapolinBGM ",
+    "file": "falas/m_sicas_e_outros/chapolinbgm.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "charuto_estilingue",
+    "title": "Charuto estilingue",
+    "file": "falas/professor_girafales/charuto_estilingue.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "chaves_bgm",
+    "title": "Chaves BGM ",
+    "file": "falas/m_sicas_e_outros/chaves_bgm.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "chaves_bgm2",
+    "title": "Chaves BGM 2",
+    "file": "falas/m_sicas_e_outros/chaves_bgm2.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "chaves_chorando",
+    "title": "Chaves chorando",
+    "file": "falas/chaves/chaves_chorando.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "chaves_de_novo",
+    "title": "Chaves de novo",
+    "file": "falas/senhor_barriga/chaves_de_novo.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "chaves_tema",
+    "title": "Chaves tema",
+    "file": "falas/m_sicas_e_outros/chaves_tema.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "chiquita_bacana",
+    "title": "Chiquita bacana",
+    "file": "falas/chiquinha/chiquita_bacana.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "choro_chiquinha",
+    "title": "Choro chiquinha",
+    "file": "falas/chiquinha/choro_chiquinha.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "churros",
+    "title": "Churros",
+    "file": "falas/seu_madruga/churros.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "churroschaves",
+    "title": "Churroschaves",
+    "file": "falas/chaves/churroschaves.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "coisa_pra_comer",
+    "title": "Coisa pra comer",
+    "file": "falas/chaves/coisa_pra_comer.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "coisas_pra_tratar",
+    "title": "Coisas pra tratar",
+    "file": "falas/dona_florinda/coisas_pra_tratar.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "como_disse",
+    "title": "Como disse",
+    "file": "falas/dona_florinda/como_disse.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "como_e_que_e",
+    "title": "Como e que e",
+    "file": "falas/dona_florinda/como_e_que_e.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "compra",
+    "title": "Compra",
+    "file": "falas/chaves/compra.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "consigrama",
+    "title": "Consigrama",
+    "file": "falas/chaves/consigrama.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "conta_tudo",
+    "title": "Conta tudo",
+    "file": "falas/p_pis/conta_tudo.mp3",
+    "category": "Pópis"
+  },
+  {
+    "id": "coragem",
+    "title": "Coragem",
+    "file": "falas/chaves/coragem.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "corinthians",
+    "title": "Corinthians",
+    "file": "falas/chapolin/corinthians.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "corneta",
+    "title": "Corneta",
+    "file": "falas/chapolin/corneta.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "corpo_do_benito",
+    "title": "Corpo do benito",
+    "file": "falas/chaves/corpo_do_benito.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "correspondencia",
+    "title": "Correspondencia",
+    "file": "falas/jaiminho/correspondencia.mp3",
+    "category": "Jaiminho"
+  },
+  {
+    "id": "couro_velho",
+    "title": "Couro velho",
+    "file": "falas/chapolin/couro_velho.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "covarde",
+    "title": "Covarde",
+    "file": "falas/dona_florinda/covarde.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "da_zero",
+    "title": "Da zero",
+    "file": "falas/chaves/da_zero.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "deixa_vai",
+    "title": "Deixa vai",
+    "file": "falas/quico/deixa_vai.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "deixar_falar",
+    "title": "Deixar falar",
+    "file": "falas/dona_florinda/deixar_falar.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "descarga_desarranjada",
+    "title": "Descarga desarranjada",
+    "file": "falas/chaves/descarga_desarranjada.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "devore_os_livros",
+    "title": "Devore os livros",
+    "file": "falas/seu_madruga/devore_os_livros.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "disco_voador",
+    "title": "Disco voador",
+    "file": "falas/chaves/disco_voador.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "dividas_sagradas",
+    "title": "Dividas sagradas",
+    "file": "falas/seu_madruga/dividas_sagradas.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "dona_neves_ficou_louca",
+    "title": "Dona neves ficou louca",
+    "file": "falas/dona_florinda/dona_neves_ficou_louca.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "dpaciencia",
+    "title": "Dpaciencia",
+    "file": "falas/chaves/dpaciencia.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "e_agora",
+    "title": "E agora",
+    "file": "falas/chaves/e_agora.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "e_o_quico",
+    "title": "E o quico",
+    "file": "falas/chaves/e_o_quico.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "empresta_dinheiro",
+    "title": "Empresta dinheiro",
+    "file": "falas/nhonho/empresta_dinheiro.mp3",
+    "category": "Nhonho"
+  },
+  {
+    "id": "enforcando",
+    "title": "Enforcando",
+    "file": "falas/quico/enforcando.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "enganadas",
+    "title": "Enganadas",
+    "file": "falas/chaves/enganadas.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "escapuliu",
+    "title": "Escapuliu",
+    "file": "falas/chaves/escapuliu.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "eu_salvo",
+    "title": "Eu salvo",
+    "file": "falas/bruxa_do_71/eu_salvo.mp3",
+    "category": "Bruxa do 71"
+  },
+  {
+    "id": "eu_sou_chapolin",
+    "title": "Eu sou chapolin",
+    "file": "falas/chapolin/eu_sou_chapolin.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "eu_vou_te_salvar",
+    "title": "Eu vou te salvar",
+    "file": "falas/professor_girafales/eu_vou_te_salvar.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "fadiga",
+    "title": "Fadiga",
+    "file": "falas/jaiminho/fadiga.mp3",
+    "category": "Jaiminho"
+  },
+  {
+    "id": "farewell_my_lovely",
+    "title": "Farewell my lovely",
+    "file": "falas/m_sicas_e_outros/farewell_my_lovely.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "ferver_o_leite",
+    "title": "Ferver o leite",
+    "file": "falas/chiquinha/ferver_o_leite.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "figaro",
+    "title": "Figaro",
+    "file": "falas/seu_madruga/figaro.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "fim_do_mundo",
+    "title": "Fim do mundo",
+    "file": "falas/professor_girafales/fim_do_mundo.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "florinda_girafales",
+    "title": "Florinda girafales",
+    "file": "falas/m_sicas_e_outros/florinda_girafales.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "fome_vergonha",
+    "title": "Fome vergonha",
+    "file": "falas/seu_madruga/fome_vergonha.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "furtado",
+    "title": "Furtado",
+    "file": "falas/sr_furtado/furtado.mp3",
+    "category": "Sr. Furtado"
+  },
+  {
+    "id": "garcom",
+    "title": "Garcom",
+    "file": "falas/chaves/garcom.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "gato_ou_quico",
+    "title": "Gato ou quico",
+    "file": "falas/chaves/gato_ou_quico.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "gentalha",
+    "title": "Gentalha",
+    "file": "falas/quico/gentalha.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "girafales_nome",
+    "title": "Girafales nome",
+    "file": "falas/professor_girafales/girafales_nome.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "gol_de_pele",
+    "title": "Gol de pele",
+    "file": "falas/professor_girafales/gol_de_pele.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "goteira_nova",
+    "title": "Goteira nova",
+    "file": "falas/chaves/goteira_nova.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "inimigos",
+    "title": "Inimigos",
+    "file": "falas/seu_madruga/inimigos.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "inquieta_por_biquini",
+    "title": "Inquieta por biquini",
+    "file": "falas/professor_girafales/inquieta_por_biquini.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "isso_isso_isso",
+    "title": "Isso isso isso",
+    "file": "falas/chaves/isso_isso_isso.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "jovem_ainda",
+    "title": "Jovem ainda",
+    "file": "falas/m_sicas_e_outros/jovem_ainda.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "junte",
+    "title": "Junte",
+    "file": "falas/dona_florinda/junte.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "kejo",
+    "title": "Kejo",
+    "file": "falas/seu_madruga/kejo.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "lapis",
+    "title": "Lapis",
+    "file": "falas/chaves/lapis.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "lerolero",
+    "title": "Lerolero",
+    "file": "falas/chapolin/lerolero.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "lobo",
+    "title": "Lobo",
+    "file": "falas/chapolin/lobo.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "lola_fernandes",
+    "title": "Lola fernandes",
+    "file": "falas/chiquinha/lola_fernandes.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "loteria",
+    "title": "Loteria",
+    "file": "falas/seu_madruga/loteria.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "madruga_esta",
+    "title": "Madruga esta",
+    "file": "falas/quico/madruga_esta.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "madruga_mama",
+    "title": "Madruga mama",
+    "file": "falas/seu_madruga/madruga_mama.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "madruga_nao",
+    "title": "Madruga nao",
+    "file": "falas/seu_madruga/madruga_nao.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "madruga_reprovada",
+    "title": "Madruga reprovada",
+    "file": "falas/seu_madruga/madruga_reprovada.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "madruga_reprovado",
+    "title": "Madruga reprovado",
+    "file": "falas/seu_madruga/madruga_reprovado.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "madruga_silencio",
+    "title": "Madruga silencio",
+    "file": "falas/seu_madruga/madruga_silencio.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "mae_do_quico",
+    "title": "Mae do quico",
+    "file": "falas/quico/mae_do_quico.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "maite_proenca",
+    "title": "Maite proenca",
+    "file": "falas/professor_girafales/maite_proenca.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "mamaequerida",
+    "title": "Mamaequerida",
+    "file": "falas/quico/mamaequerida.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "maquina",
+    "title": "Maquina",
+    "file": "falas/quico/maquina.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "maravilhas",
+    "title": "Maravilhas",
+    "file": "falas/senhor_barriga/maravilhas.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "marreta_bionica",
+    "title": "Marreta bionica",
+    "file": "falas/chapolin/marreta_bionica.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "me_defender",
+    "title": "Me defender",
+    "file": "falas/chapolin/me_defender.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "me_diga_papi",
+    "title": "Me diga papi",
+    "file": "falas/chiquinha/me_diga_papi.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "me_nego_a_dever",
+    "title": "Me nego a dever",
+    "file": "falas/chaves/me_nego_a_dever.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "medroso",
+    "title": "Medroso",
+    "file": "falas/chiquinha/medroso.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "mergulhistas_profissionais",
+    "title": "Mergulhistas profissionais",
+    "file": "falas/chaves/mergulhistas_profissionais.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "milagre",
+    "title": "Milagre",
+    "file": "falas/dona_florinda/milagre.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "minha_senhora",
+    "title": "Minha senhora",
+    "file": "falas/seu_madruga/minha_senhora.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "misteryo",
+    "title": "Misteryo",
+    "file": "falas/chaves/misteryo.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "moeda",
+    "title": "Moeda",
+    "file": "falas/chiquinha/moeda.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "monges",
+    "title": "Monges",
+    "file": "falas/senhor_barriga/monges.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "movimentos_calculados",
+    "title": "Movimentos calculados",
+    "file": "falas/chapolin/movimentos_calculados.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "mum",
+    "title": "Mum",
+    "file": "falas/m_sicas_e_outros/mum.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "na_salada",
+    "title": "Na salada",
+    "file": "falas/seu_madruga/na_salada.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "nao_deu",
+    "title": "Nao deu",
+    "file": "falas/quico/nao_deu.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "nao_empresto_mae",
+    "title": "Nao empresto mae",
+    "file": "falas/quico/nao_empresto_mae.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "nao_fiz_nada",
+    "title": "Nao fiz nada",
+    "file": "falas/godinez/nao_fiz_nada.mp3",
+    "category": "Godinez"
+  },
+  {
+    "id": "nao_grita",
+    "title": "Nao grita",
+    "file": "falas/quico/nao_grita.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "nao_passa_isso",
+    "title": "Nao passa isso",
+    "file": "falas/professor_girafales/nao_passa_isso.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "nao_sao_pedras",
+    "title": "Nao sao pedras",
+    "file": "falas/chapolin/nao_sao_pedras.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "nao_se_irrite",
+    "title": "Nao se irrite",
+    "file": "falas/chaves/nao_se_irrite.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "nao_sou_sua_mae",
+    "title": "Nao sou sua mae",
+    "file": "falas/chaves/nao_sou_sua_mae.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "nao_tem_biscoito",
+    "title": "Nao tem biscoito",
+    "file": "falas/chaves/nao_tem_biscoito.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "nao_tenho_medo",
+    "title": "Nao tenho medo",
+    "file": "falas/quico/nao_tenho_medo.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "nasca_de_bacana",
+    "title": "Nasca de bacana",
+    "file": "falas/chaves/nasca_de_bacana.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "nem_parece",
+    "title": "Nem parece",
+    "file": "falas/chaves/nem_parece.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "nenhuma_bruxa",
+    "title": "Nenhuma bruxa",
+    "file": "falas/bruxa_do_71/nenhuma_bruxa.mp3",
+    "category": "Bruxa do 71"
+  },
+  {
+    "id": "nobreza",
+    "title": "Nobreza",
+    "file": "falas/chapolin/nobreza.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "noite_serena",
+    "title": "Noite serena",
+    "file": "falas/m_sicas_e_outros/noite_serena.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "nossa",
+    "title": "Nossa",
+    "file": "falas/chapolin/nossa.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "nunca",
+    "title": "Nunca",
+    "file": "falas/seu_madruga/nunca.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "o_que_disse",
+    "title": "O que disse",
+    "file": "falas/seu_madruga/o_que_disse.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "o_que_tem_de_bom",
+    "title": "O que tem de bom",
+    "file": "falas/dona_florinda/o_que_tem_de_bom.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "olha_ai",
+    "title": "Olha ai",
+    "file": "falas/senhor_barriga/olha_ai.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "olha_ele",
+    "title": "Olha ele",
+    "file": "falas/nhonho/olha_ele.mp3",
+    "category": "Nhonho"
+  },
+  {
+    "id": "outra_vez",
+    "title": "Outra vez",
+    "file": "falas/senhor_barriga/outra_vez.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "outro_gato",
+    "title": "Outro gato",
+    "file": "falas/chaves/outro_gato.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "outro_golpe",
+    "title": "Outro golpe",
+    "file": "falas/seu_madruga/outro_golpe.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "ovo",
+    "title": "Ovo",
+    "file": "falas/quico/ovo.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "paga_o_que_deve",
+    "title": "Paga o que deve",
+    "file": "falas/chaves/paga_o_que_deve.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "pague_o_aluguel",
+    "title": "Pague o aluguel",
+    "file": "falas/senhor_barriga/pague_o_aluguel.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "pao_de_lo",
+    "title": "Pao de lo",
+    "file": "falas/chaves/pao_de_lo.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "papi",
+    "title": "Papi",
+    "file": "falas/quico/papi.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "parangarico",
+    "title": "Parangarico",
+    "file": "falas/chapolin/parangarico.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "parede",
+    "title": "Parede",
+    "file": "falas/quico/parede.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "pede_mais_um",
+    "title": "Pede mais um",
+    "file": "falas/seu_madruga/pede_mais_um.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "pela_cabeca",
+    "title": "Pela cabeca",
+    "file": "falas/chaves/pela_cabeca.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "pele",
+    "title": "Pele",
+    "file": "falas/chaves/pele.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "pepe",
+    "title": "Pepe",
+    "file": "falas/chapolin/pepe.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "pergunta",
+    "title": "Pergunta",
+    "file": "falas/senhor_barriga/pergunta.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "perolas",
+    "title": "Perolas",
+    "file": "falas/godinez/perolas.mp3",
+    "category": "Godinez"
+  },
+  {
+    "id": "piripaque",
+    "title": "Piripaque",
+    "file": "falas/chaves/piripaque.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "pista",
+    "title": "Pista",
+    "file": "falas/godinez/pista.mp3",
+    "category": "Godinez"
+  },
+  {
+    "id": "pobre_honrado",
+    "title": "Pobre honrado",
+    "file": "falas/seu_madruga/pobre_honrado.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "poise_poise",
+    "title": "Poise poise",
+    "file": "falas/chiquinha/poise_poise.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "porque_gritou",
+    "title": "Porque gritou",
+    "file": "falas/chapolin/porque_gritou.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "prefiro_morrer",
+    "title": "Prefiro morrer",
+    "file": "falas/chaves/prefiro_morrer.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "prerigo",
+    "title": "Prerigo",
+    "file": "falas/seu_madruga/prerigo.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "primeira_no_mundo",
+    "title": "Primeira no mundo",
+    "file": "falas/chaves/primeira_no_mundo.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "problema",
+    "title": "Problema",
+    "file": "falas/dona_florinda/problema.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "que_burrico",
+    "title": "Que burrico",
+    "file": "falas/chaves/que_burrico.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "que_calor",
+    "title": "Que calor",
+    "file": "falas/senhor_barriga/que_calor.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "que_que_foi",
+    "title": "Que que foi",
+    "file": "falas/seu_madruga/que_que_foi.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "quico_cafe",
+    "title": "Quico cafe",
+    "file": "falas/quico/quico_cafe.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "quico_chora",
+    "title": "Quico chora",
+    "file": "falas/quico/quico_chora.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "quico_flores",
+    "title": "Quico flores",
+    "file": "falas/quico/quico_flores.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "quico_na_agua",
+    "title": "Quico na agua",
+    "file": "falas/professor_girafales/quico_na_agua.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "rabo",
+    "title": "Rabo",
+    "file": "falas/chaves/rabo.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "risada",
+    "title": "Risada",
+    "file": "falas/m_sicas_e_outros/risada.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "risada_barriga",
+    "title": "Risada barriga",
+    "file": "falas/senhor_barriga/risada_barriga.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "risada_madruga",
+    "title": "Risada madruga",
+    "file": "falas/seu_madruga/risada_madruga.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "risada_quico",
+    "title": "Risada quico",
+    "file": "falas/quico/risada_quico.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "sanduiche_de_ovo",
+    "title": "Sanduiche de ovo",
+    "file": "falas/quico/sanduiche_de_ovo.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "sapatos",
+    "title": "Sapatos",
+    "file": "falas/seu_madruga/sapatos.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "sapinhos",
+    "title": "Sapinhos",
+    "file": "falas/m_sicas_e_outros/sapinhos.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "satanas",
+    "title": "Satanas",
+    "file": "falas/bruxa_do_71/satanas.mp3",
+    "category": "Bruxa do 71"
+  },
+  {
+    "id": "senhor_barba",
+    "title": "Senhor barba",
+    "file": "falas/seu_madruga/senhor_barba.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "senhor_graxa",
+    "title": "Senhor graxa",
+    "file": "falas/seu_madruga/senhor_graxa.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "shhhh",
+    "title": "Shhhh",
+    "file": "falas/seu_madruga/shhhh.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "somos_todos_piratas",
+    "title": "Somos todos piratas",
+    "file": "falas/m_sicas_e_outros/somos_todos_piratas.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "sorriso",
+    "title": "Sorriso",
+    "file": "falas/seu_madruga/sorriso.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "strike_one",
+    "title": "Strike one",
+    "file": "falas/quico/strike_one.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "strike_two",
+    "title": "Strike two",
+    "file": "falas/quico/strike_two.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "subir_cadeira",
+    "title": "Subir cadeira",
+    "file": "falas/chiquinha/subir_cadeira.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "ta_chorando",
+    "title": "Ta chorando",
+    "file": "falas/chaves/ta_chorando.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "tangamandapio",
+    "title": "Tangamandapio",
+    "file": "falas/jaiminho/tangamandapio.mp3",
+    "category": "Jaiminho"
+  },
+  {
+    "id": "tatata",
+    "title": "Tatata",
+    "file": "falas/professor_girafales/tatata.mp3",
+    "category": "Professor Girafales"
+  },
+  {
+    "id": "tem_de_burro",
+    "title": "Tem de burro",
+    "file": "falas/chiquinha/tem_de_burro.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "tema_madruga",
+    "title": "Tema madruga",
+    "file": "falas/m_sicas_e_outros/tema_madruga.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "tema_quico",
+    "title": "Tema quico",
+    "file": "falas/m_sicas_e_outros/tema_quico.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "tenho_vergonha",
+    "title": "Tenho vergonha",
+    "file": "falas/quico/tenho_vergonha.mp3",
+    "category": "Quico"
+  },
+  {
+    "id": "ter_uma_mae",
+    "title": "Ter uma mae",
+    "file": "falas/chaves/ter_uma_mae.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "time_is_money",
+    "title": "Time is money",
+    "file": "falas/chapolin/time_is_money.mp3",
+    "category": "Chapolin"
+  },
+  {
+    "id": "todas_assim",
+    "title": "Todas assim",
+    "file": "falas/seu_madruga/todas_assim.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "toma",
+    "title": "Toma",
+    "file": "falas/seu_madruga/toma.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "torta_pra_jaiminho",
+    "title": "Torta pra jaiminho",
+    "file": "falas/jaiminho/torta_pra_jaiminho.mp3",
+    "category": "Jaiminho"
+  },
+  {
+    "id": "trabalhar",
+    "title": "Trabalhar",
+    "file": "falas/seu_madruga/trabalhar.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "trabalhoso",
+    "title": "Trabalhoso",
+    "file": "falas/seu_madruga/trabalhoso.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "txuin",
+    "title": "Txuin",
+    "file": "falas/m_sicas_e_outros/txuin.mp3",
+    "category": "Músicas e Outros"
+  },
+  {
+    "id": "um_olho_so",
+    "title": "Um olho so",
+    "file": "falas/chaves/um_olho_so.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "vai_encher_outro",
+    "title": "Vai encher outro",
+    "file": "falas/chaves/vai_encher_outro.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "vai_ser_pior",
+    "title": "Vai ser pior",
+    "file": "falas/dona_florinda/vai_ser_pior.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "vaomatar",
+    "title": "Vaomatar",
+    "file": "falas/chaves/vaomatar.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "velha_reumatica",
+    "title": "Velha reumatica",
+    "file": "falas/dona_florinda/velha_reumatica.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "velho_pancudo",
+    "title": "Velho pancudo",
+    "file": "falas/chaves/velho_pancudo.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "velorio",
+    "title": "Velorio",
+    "file": "falas/senhor_barriga/velorio.mp3",
+    "category": "Senhor Barriga"
+  },
+  {
+    "id": "vinganca",
+    "title": "Vinganca",
+    "file": "falas/seu_madruga/vinganca.mp3",
+    "category": "Seu Madruga"
+  },
+  {
+    "id": "violao_varal",
+    "title": "Violao varal",
+    "file": "falas/chaves/violao_varal.mp3",
+    "category": "Chaves"
+  },
+  {
+    "id": "voce_vai_ver",
+    "title": "Voce vai ver",
+    "file": "falas/chiquinha/voce_vai_ver.mp3",
+    "category": "Chiquinha"
+  },
+  {
+    "id": "xadrez",
+    "title": "Xadrez",
+    "file": "falas/godinez/xadrez.mp3",
+    "category": "Godinez"
+  },
+  {
+    "id": "xicara",
+    "title": "Xicara",
+    "file": "falas/dona_florinda/xicara.mp3",
+    "category": "Dona Florinda"
+  },
+  {
+    "id": "xylophone",
+    "title": "Xylophone",
+    "file": "falas/m_sicas_e_outros/xylophone.mp3",
+    "category": "Músicas e Outros"
+  }
+]

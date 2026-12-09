@@ -1,0 +1,9 @@
+CHAVINHO GROOVE v3 — CATÁLOGO REORGANIZADO COM BASE NOS PRINTS DO ANDROID
+
+Extraia o ZIP inteiro e execute INICIAR_OFFLINE.bat. Mantenha a janela do servidor aberta.
+
+As imagens e fundos são os recursos originais extraídos do APK. A tela inicial mostra a lista vertical de personagens. Ao tocar num personagem, abre a lista rolável de falas, com miniatura à esquerda e texto à direita, como nas capturas do Android.
+
+Os MP3 estão separados em pastas dentro de falas/. O arquivo sounds.json liga cada título ao caminho correspondente. Favoritos ficam no navegador.
+
+A lista de títulos foi transcrita das capturas fornecidas. A conferência de nomes de áudio ainda pode exigir ajuste pontual nos casos em que o nome do recurso MP3 não corresponde literalmente ao título mostrado pelo app. Consulte CONFERENCIA_CATEGORIAS.json para a contagem.
