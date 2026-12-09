@@ -10,7 +10,7 @@
 
 /* Identidade visual do topo e fundo integral de Favoritos */
 .top{background:#000!important}
-.app-logo{display:block;width:72px;height:54px;max-width:42vw;object-fit:contain;margin:auto}
+.appname{font-weight:600;margin:auto;text-align:center;letter-spacing:.2px}
 #screen.is-favorites{background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important}
 .fav{color:#ffd21f!important}
 .sound-fav{color:#ffd21f!important}

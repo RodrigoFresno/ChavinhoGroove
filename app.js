@@ -14,4 +14,4 @@ audio.onended=()=>{playingId=null;if(!$('#sounds').hidden)renderSounds()};audio.
 function goHome(){if($('#sounds').hidden)return;audio.pause();playingId=null;current=null;$('#sounds').hidden=true;$('#home').hidden=false;$('#back').classList.remove('show');$('#bottomBack').classList.remove('show');$('#screen').classList.remove('has-sounds');$('#screen').style.backgroundImage='url("assets/bgnew2.jpg")';$('#screen').scrollTop=0}
 $('#back').onclick=goHome;$('#bottomBack').onclick=goHome;
 $('#fav').onclick=()=>openCat('Favoritos');function toast(t){let e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2400)}function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=toplogo-size2-20261209', {scope: './'}).catch(()=>{}));
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=cache-recovery-20261209', {scope: './'}).catch(()=>{}));
