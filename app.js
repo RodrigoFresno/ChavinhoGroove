@@ -8,7 +8,7 @@ function renderSounds(){let list=sounds.filter(s=>current==='Favoritos'?favs.inc
 function iconFor(cat){return (categories.find(c=>(c.category||c.name)===cat)||categories[0]).icon}
 function play(id){let s=sounds.find(x=>x.id===id);if(!s)return;audio.pause();audio.currentTime=0;audio.src=s.file;audio.load();audio.play().catch(()=>toast('Falha ao reproduzir: '+s.title));playingId=id;renderSounds();}
 audio.onended=()=>{playingId=null;if(!$('#sounds').hidden)renderSounds()};audio.onerror=()=>toast('Não foi possível abrir o arquivo de áudio.');
-function goHome(){if($('#sounds').hidden)return;audio.pause();playingId=null;current=null;$('#sounds').hidden=true;$('#home').hidden=false;$('#back').classList.remove('show');$('#bottomBack').classList.remove('show');$('#screen').classList.remove('has-sounds');$('#screen').style.backgroundImage='url("assets/bgnew.jpg")';$('#screen').scrollTop=0}
+function goHome(){if($('#sounds').hidden)return;audio.pause();playingId=null;current=null;$('#sounds').hidden=true;$('#home').hidden=false;$('#back').classList.remove('show');$('#bottomBack').classList.remove('show');$('#screen').classList.remove('has-sounds');$('#screen').style.backgroundImage='url("assets/bgnew2.jpg")';$('#screen').scrollTop=0}
 $('#back').onclick=goHome;$('#bottomBack').onclick=goHome;
 let swipeStart=null;
 $('#screen').addEventListener('touchstart',e=>{if($('#sounds').hidden||e.touches.length!==1)return;const t=e.touches[0];swipeStart={x:t.clientX,y:t.clientY};},{passive:true});
