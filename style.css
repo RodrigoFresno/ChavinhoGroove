@@ -7,8 +7,3 @@
 .bottom-back.show{display:flex}
 .bottom-back:active{transform:translateX(-50%) scale(.97)}
 @media(min-width:561px){#screen{height:calc(100% - 40px)}}
-
-/* v1.0: preenchimento suave das áreas verticais sem repetir nem deformar a imagem */
-#screen{isolation:isolate;background-size:contain!important;background-position:center center!important;background-repeat:no-repeat!important;background-color:#000!important}
-#screen::before{content:"";position:absolute;z-index:0;inset:-24px;pointer-events:none;background-image:inherit;background-size:cover;background-position:center center;background-repeat:no-repeat;filter:blur(24px);opacity:.38;transform:scale(1.04)}
-#screen>*{position:relative;z-index:1}
